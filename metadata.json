@@ -1,0 +1,6 @@
+{
+  "name": "Tezload Logistics Platform",
+  "description": "On-demand freight and logistics ecosystem featuring a User App, Driver Dispatch App, Super Admin Control Center, and Server-Driven UI Configuration engine.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
